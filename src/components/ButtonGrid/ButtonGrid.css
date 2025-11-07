@@ -1,0 +1,44 @@
+
+.button-grid {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.memory-buttons,
+.function-buttons,
+.number-pad {
+  display: grid;
+  gap: 8px;
+}
+
+.memory-buttons {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.function-buttons {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.number-pad {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.equals-btn {
+  grid-column: span 1;
+}
+
+@media (max-width: 768px) {
+  .button-grid {
+    padding: 15px;
+  }
+
+  .memory-buttons {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .function-buttons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
